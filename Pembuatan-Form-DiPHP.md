@@ -40,16 +40,16 @@ Mengapa inputan data pada file html dapat meenghasilkan ouput file PHP? Karena p
 	
 ![8](https://user-images.githubusercontent.com/62317429/84590335-74197780-adea-11ea-9290-4a3c016f8763.jpg)
 
-**Hasilnya **
+**Hasilnya**
 ![9](https://user-images.githubusercontent.com/62317429/84590341-767bd180-adea-11ea-9335-f0b56b22174e.jpg)
 
 
 ![10](https://user-images.githubusercontent.com/62317429/84590343-77146800-adea-11ea-9f65-7aea4e33425d.jpg)
 
                 
-
-**                                         LEBIH DAN KURANG MOHON MAAF                                   **
-                                           **SEKIAN DAN TERIMAKASIH**
+                                         **   LEBIH DAN KURANG MOHON MAAF ** 
+                                 
+                                            **  SEKIAN DAN TERIMAKASIH**
                             
 
 
