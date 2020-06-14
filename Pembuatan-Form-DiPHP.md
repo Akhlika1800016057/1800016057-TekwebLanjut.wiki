@@ -32,18 +32,24 @@ Mengapa inputan data pada file html dapat meenghasilkan ouput file PHP? Karena p
 
 7.Tugas kedua, lakukan hal yang sama seperti tugas pertama, yaitu buat kode HTML sebagai inputan, kemudian buat kode PHP sebagai output yang akan dipanggil oleh kode HTML dengan cara menyisipkan atau memasukkan file php kedalam kode HTML yang sudah dibuat, sehingga nantinya ketika data pada form kode HTML selesai di inputkan dan di submit, maka kode HTML ini akan melakukan pemanggilan terhadap kode PHP sehingga output yang muncul merupakan  file PHP dengan data yang sebelumnya sudah diinput pada form dari kode HTML seperti gambar dibawah ini.
 
-Kode HTML
+**Kode HTML**
 ![6](https://user-images.githubusercontent.com/62317429/84590332-6f54c380-adea-11ea-8346-61e7fc2c1f33.jpg)
 
-Kode PHP
+**Kode PHP**
 ![7](https://user-images.githubusercontent.com/62317429/84590333-7085f080-adea-11ea-87ae-656ff0520746.jpg)
 	
 ![8](https://user-images.githubusercontent.com/62317429/84590335-74197780-adea-11ea-9290-4a3c016f8763.jpg)
 
-Hasilnya 
+**Hasilnya **
 ![9](https://user-images.githubusercontent.com/62317429/84590341-767bd180-adea-11ea-9335-f0b56b22174e.jpg)
 
 
 ![10](https://user-images.githubusercontent.com/62317429/84590343-77146800-adea-11ea-9f65-7aea4e33425d.jpg)
+
+                
+
+**                                         LEBIH DAN KURANG MOHON MAAF                                   **
+                                           **SEKIAN DAN TERIMAKASIH**
+                            
 
 
